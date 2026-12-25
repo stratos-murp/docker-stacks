@@ -1,0 +1,6 @@
+# docker-stacks (stratos-murp) local ignores
+.env
+data/
+build/
+.env.*.local
+*.bak
